@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Are open-source coding bounties still funded? A December 2026 count (Algora, Opire, IssueHunt)</title>
+<meta name="description" content="We counted every open GitHub issue touched by the Algora and Opire bounty bots: 245 issues, how many sit in established repos, how many carry money, and how much each Algora org has actually paid out.">
+<link rel="canonical" href="https://qordjr2037-ctrl.github.io/oss-bounty-reality/">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:920px;margin:2rem auto;padding:0 1rem;color:#1a1a1a}table{border-collapse:collapse;width:100%;font-size:14px;margin:1rem 0}td,th{border-bottom:1px solid #ddd;padding:.35rem .5rem;text-align:left;vertical-align:top}th{background:#f4f4f4}.n{font-size:1.4rem;font-weight:700}code{background:#f4f4f4;padding:0 .25rem}.box{border:1px solid #ddd;border-radius:6px;padding: .75rem 1rem;margin:1rem 0}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Open-source coding bounty availability, December 2026","description":"Counts of open GitHub issues with Algora or Opire bounty bot comments, repo trust filters, funded Opire rewards and Algora organisation payout histories.","dateModified":"2026-12-19","creator":{"@type":"Organization","name":"oss-bounty-reality"},"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+</head><body>
+<h1>Are open-source coding bounties still funded?</h1>
+<p>Snapshot taken 2026-12-19 (UTC). Every number below comes from a public source you can re-run yourself: the GitHub search API, <code>api.opire.dev/rewards</code> and each organisation's public page on algora.io.</p>
+
+<div class="box"><p class="n">245 open issues &rarr; 25 in established repos &rarr; 0 with money we could confirm on the issue</p>
+<p>Of 245 open GitHub issues where the Algora or Opire bot has commented, 220 fail at least one basic trust check (repo under 50 stars, a repo named after bounties, five or more “bounties” from one small repo, more than 60 comments, or Q&amp;A tasks). Of the 25 left, 18 come from one repo whose tasks are marked <code>$0</code>. On the remaining 7 issues in well-known projects the Opire bot replies <em>“this issue does not have any reward yet”</em>.</p></div>
+
+<h2>Funded Opire rewards right now: 6 issues, $412 in total</h2>
+<p>Straight from <code>api.opire.dev/rewards</code>. “Claimers” already submitted a solution, “trying” said they are working on it. The issue with the most money per competitor is the one to read first.</p>
+<table><tr><th>Issue</th><th>Title</th><th>Reward</th><th>Claimers</th><th>Trying</th><th>Opened</th></tr>
+<tr><td><a href="https://github.com/agent402-dev/agent402-toolkit/issues/26" rel="nofollow">agent402-dev/agent402-toolkit/issues/26</a></td><td>Example: an agent framework buys a job with a seller bond and claims it when nothing arrives</td><td>$100</td><td>23</td><td>37</td><td>2026-12-08</td></tr>
+<tr><td><a href="https://github.com/agent402-dev/agent402-toolkit/issues/2" rel="nofollow">agent402-dev/agent402-toolkit/issues/2</a></td><td>Example: pre-pay check of an x402 endpoint in a CrewAI agent</td><td>$100</td><td>11</td><td>22</td><td>2026-12-05</td></tr>
+<tr><td><a href="https://github.com/rodrigompy/bugb/issues/1" rel="nofollow">rodrigompy/bugb/issues/1</a></td><td>c1work</td><td>$100</td><td>0</td><td>0</td><td>2026-05-31</td></tr>
+<tr><td><a href="https://github.com/agent402-dev/agent402-toolkit/issues/3" rel="nofollow">agent402-dev/agent402-toolkit/issues/3</a></td><td>Example: pre-pay check of an x402 endpoint in a Mastra agent</td><td>$50</td><td>9</td><td>14</td><td>2026-12-05</td></tr>
+<tr><td><a href="https://github.com/radumarias/rencfs/issues/3" rel="nofollow">radumarias/rencfs/issues/3</a></td><td>research implementation for Windows</td><td>$42</td><td>0</td><td>0</td><td>2024-07-30</td></tr>
+<tr><td><a href="https://github.com/flowese/UdioWrapper/issues/7" rel="nofollow">flowese/UdioWrapper/issues/7</a></td><td>500 Server Error - Auto Solve hcapcha</td><td>$20</td><td>40</td><td>62</td><td>2024-04-24</td></tr></table>
+
+<h2>What Algora organisations have actually paid</h2>
+<p>Algora's own site now describes the company as a hiring platform; bounties are the older product. The public org pages still show completed payouts. Total across these 17 orgs: $382,850 over 2368 payouts. The last column is the age of the newest completed bounty on that org's page, which tells you whether the org still uses bounties.</p>
+<table><tr><th>Org</th><th>Paid in total</th><th>Payouts</th><th>Average</th><th>Newest completed</th></tr>
+<tr><td><a href="https://algora.io/zio/bounties" rel="nofollow">zio</a></td><td>$124,025</td><td>463</td><td>$268</td><td>8 months ago</td></tr>
+<tr><td><a href="https://algora.io/golemcloud/bounties" rel="nofollow">golemcloud</a></td><td>$89,950</td><td>27</td><td>$3331</td><td>10 months ago</td></tr>
+<tr><td><a href="https://algora.io/projectdiscovery/bounties" rel="nofollow">projectdiscovery</a></td><td>$35,625</td><td>226</td><td>$158</td><td>8 months ago</td></tr>
+<tr><td><a href="https://algora.io/mediar-ai/bounties" rel="nofollow">mediar-ai</a></td><td>$30,470</td><td>289</td><td>$105</td><td>1 year ago</td></tr>
+<tr><td><a href="https://algora.io/tscircuit/bounties" rel="nofollow">tscircuit</a></td><td>$20,419</td><td>707</td><td>$29</td><td>1 year 1 month ago</td></tr>
+<tr><td><a href="https://algora.io/maybe-finance/bounties" rel="nofollow">maybe-finance</a></td><td>$18,000</td><td>61</td><td>$295</td><td>1 year 7 months ago</td></tr>
+<tr><td><a href="https://algora.io/activepieces/bounties" rel="nofollow">activepieces</a></td><td>$12,725</td><td>173</td><td>$74</td><td>6 months ago</td></tr>
+<tr><td><a href="https://algora.io/triggerdotdev/bounties" rel="nofollow">triggerdotdev</a></td><td>$9,920</td><td>106</td><td>$94</td><td>2 years 2 months ago</td></tr>
+<tr><td><a href="https://algora.io/permitio/bounties" rel="nofollow">permitio</a></td><td>$9,780</td><td>18</td><td>$543</td><td>1 year 2 months ago</td></tr>
+<tr><td><a href="https://algora.io/archestra-ai/bounties" rel="nofollow">archestra-ai</a></td><td>$7,933</td><td>63</td><td>$126</td><td>5 months ago</td></tr>
+<tr><td><a href="https://algora.io/deskflow/bounties" rel="nofollow">deskflow</a></td><td>$5,950</td><td>15</td><td>$397</td><td>1 year 5 months ago</td></tr>
+<tr><td><a href="https://algora.io/twentyhq/bounties" rel="nofollow">twentyhq</a></td><td>$5,100</td><td>11</td><td>$464</td><td>1 year 4 months ago</td></tr>
+<tr><td><a href="https://algora.io/highlight/bounties" rel="nofollow">highlight</a></td><td>$3,840</td><td>33</td><td>$116</td><td>1 year 10 months ago</td></tr>
+<tr><td><a href="https://algora.io/documenso/bounties" rel="nofollow">documenso</a></td><td>$3,575</td><td>66</td><td>$54</td><td>5 months ago</td></tr>
+<tr><td><a href="https://algora.io/keephq/bounties" rel="nofollow">keephq</a></td><td>$3,536</td><td>80</td><td>$44</td><td>1 year 6 months ago</td></tr>
+<tr><td><a href="https://algora.io/coollabsio/bounties" rel="nofollow">coollabsio</a></td><td>$1,402</td><td>28</td><td>$50</td><td>7 months ago</td></tr>
+<tr><td><a href="https://algora.io/zed-industries/bounties" rel="nofollow">zed-industries</a></td><td>$600</td><td>2</td><td>$300</td><td>2 years 8 months ago</td></tr></table>
+
+<h2>How to use this before spending a weekend on a bounty</h2>
+<ol>
+<li>Open the bounty bot's comment on the issue. If it says there is no reward, there is no reward, whatever the title says.</li>
+<li>Check the repo: stars, recent merged PRs from outside contributors, and whether past bounties on its algora.io page were paid.</li>
+<li>Count claimers. A $100 reward with 23 claimers pays about $4 per attempt on average.</li>
+<li>Skip tasks that ask you to defeat CAPTCHAs, scrape against terms, or run unknown code on your machine.</li>
+</ol>
+
+<h2>Method</h2>
+<p>GitHub issue search queries: <code>commenter:app/algora-pbc is:issue is:open</code> (364 results, first 100 read) and <code>commenter:app/opirebot is:issue is:open</code> (147 results, all read). The equivalent search for the IssueHunt bot returned an HTTP 422 error, so IssueHunt issues are not counted here. Repo stars from the GitHub repository search. Trust-check failures by rule: comments&gt;60 11, bounty-repo 95, many-from-one 110, stars&lt;50 99, repo-unknown 6, qa-task 18 (an issue can fail more than one).</p>
+<p>Not affiliated with Algora, Opire or IssueHunt. No referral links on this page.</p>
+<p>Updated 2026-12-19.</p>
+</body></html>
