@@ -3,6 +3,8 @@
 A re-runnable count of open GitHub bounty issues and what the bounty platforms have actually paid out.
 Full page with tables: https://qordjr2037-ctrl.github.io/oss-bounty-reality/
 
+한국어: 접수 중인 현금 상금 공모전 기대값 순위(총상금 ÷ 조회수, 참가비·SNS·학생/지역 한정 제외) https://qordjr2037-ctrl.github.io/oss-bounty-reality/contest/
+
 ## Headline numbers (snapshot 2026-12-19 UTC)
 
 | Step | Issues |
