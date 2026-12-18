@@ -1,0 +1,23 @@
+name: contest-refresh
+on:
+  schedule:
+    - cron: '53 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -fsS --max-time 60 https://4eok.185.8.106.224.sslip.io/gig-contest.html -o /tmp/c.html
+          n=$(grep -c 'data-end=' /tmp/c.html)
+          grep -q '</table>' /tmp/c.html
+          test "$n" -ge 5
+          cp /tmp/c.html contest/index.html
+          if git diff --quiet; then exit 0; fi
+          git config user.name contest-refresh
+          git config user.email actions@users.noreply.github.com
+          git commit -am "contest: refresh"
+          git push
